@@ -35,15 +35,11 @@ def index(request):
     ).order_by('-q_count')
 
     roadmap = RoadMap.objects.all()
-    # advisers = Person.objects.filter(is_adviser=True)
-    teammates = Person.objects.filter(is_team=True)[:4]
     context = {'promos': promos,
                'emer_blocks': emer_blocks,
                'services': services,
                'medium': medium,
                'roadmap': roadmap,
-               # 'advisers': advisers,
-               'teammates': teammates,
                }
     if request.LANGUAGE_CODE == 'ru':
         news = News.objects.filter(
