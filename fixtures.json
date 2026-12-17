@@ -951,8 +951,8 @@
   "pk": 10,
   "fields": {
     "year": 2023,
-    "text": "<p>Переход к новой версии 0.8.0</p>\r\n\r\n<p>Дальнейшее улучшение кода проекта</p>",
-    "text_en": "<p>New version 0.8.0</p>\r\n\r\n<p>Further code improvement</p>"
+    "text": "<p>Выпущен Emercoin 0.8.0 &mdash; новая линия ядра на базе Bitcoin Core 0.19.</p>\r\n\r\n<p>Обновления 0.8.1&ndash;0.8.3 с исправлениями и улучшениями.</p>",
+    "text_en": "<p>Released Emercoin 0.8.0, the new core line based on Bitcoin Core 0.19.</p>\r\n\r\n<p>Updates 0.8.1&ndash;0.8.3 with fixes and improvements.</p>"
   }
 },
 {
@@ -962,6 +962,33 @@
     "year": 2022,
     "text": "<p>Подготовка к переходу на ядро Биткоина 0.19.1</p>",
     "text_en": "<p>Preparing for the transition to Bitcoin Core 0.19.1</p>"
+  }
+},
+{
+  "model": "info.roadmap",
+  "pk": 13,
+  "fields": {
+    "year": 2024,
+    "text": "<p>Emercoin 0.8.5: защита блоков PoS/PoW от квантовых атак &mdash; награда за минтинг уходит на новый выход P2WPKH, который раскрывает только хеш открытого ключа.</p>\r\n\r\n<p>Emercoin 0.8.4 с исправлениями и улучшениями.</p>",
+    "text_en": "<p>Emercoin 0.8.5: quantum attack protection for PoS/PoW blocks &mdash; minting rewards go to a fresh P2WPKH output that reveals only a hash of the public key.</p>\r\n\r\n<p>Emercoin 0.8.4 with fixes and improvements.</p>"
+  }
+},
+{
+  "model": "info.roadmap",
+  "pk": 14,
+  "fields": {
+    "year": 2026,
+    "text": "<p>Emercoin 0.8.6: усиление безопасности, сборки для Linux ARM64, первый релиз, собранный и опубликованный CI с аттестациями происхождения сборки.</p>\r\n\r\n<p>Emercoin 0.8.7: современные библиотеки &mdash; OpenSSL 3.5, Qt 5.15, Boost 1.92, C++17.</p>\r\n\r\n<p>Emercoin 0.8.8: сетевое обновление V10 (хардфорк); несколько имён в одной транзакции разрешены на любой высоте.</p>\r\n\r\n<p>swap.emercoin.com: покупка EMC за USDT, с MCP-расширением для AI-агентов.</p>",
+    "text_en": "<p>Emercoin 0.8.6: security hardening, Linux ARM64 builds, and the first release built and published by CI with build provenance attestations.</p>\r\n\r\n<p>Emercoin 0.8.7: modern libraries &mdash; OpenSSL 3.5, Qt 5.15, Boost 1.92, C++17.</p>\r\n\r\n<p>Emercoin 0.8.8: the V10 network upgrade (hard fork); several names in one transaction are valid at any height.</p>\r\n\r\n<p>swap.emercoin.com: buy EMC with USDT, with an MCP extension for AI agents.</p>"
+  }
+},
+{
+  "model": "info.roadmap",
+  "pk": 15,
+  "fields": {
+    "year": 2027,
+    "text": "<p>Готовимся к наступлению технологической сингулярности. AI-агенты начинают действовать, помнить и платить сами, и им нужны записи, которыми не владеет и которые не может отключить ни один вендор.</p>\r\n\r\n<p>Emercoin как такой слой: публичный блокчейн, работающий с 2013 года, где идентичность и память агента могут пережить платформу, которая его создала.</p>\r\n\r\n<p>Надёжное и актуальное ядро без обещаний с датами: поддерживаемые библиотеки, проверяемые сборки CI, сетевые обновления только тогда, когда они нужны. Выпускаем, когда готово, и сообщаем в новостях.</p>",
+    "text_en": "<p>Preparing for the technological singularity. AI agents are starting to act, remember and pay on their own, and they need records that no single vendor owns or can switch off.</p>\r\n\r\n<p>Emercoin as that layer: a public chain running since 2013, where an agent&rsquo;s identity and memory can outlive the platform that created it.</p>\r\n\r\n<p>A secure, current core without dated promises: maintained libraries, verifiable CI builds, network upgrades only when they are needed. We ship when it is ready and announce it in the news.</p>"
   }
 },
 {
