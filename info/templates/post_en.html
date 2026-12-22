@@ -12,7 +12,21 @@
     <meta name="keywords" content="News, Emercoin" />
      <meta name="description" content="News: {{ post.title_en }}" />
         <meta property="og:title" content="{{ post.title_en }}" />
+        <meta property="og:type" content="article" />
 {% endblock %}
+
+{% block og_image %}
+{% if post.image_en %}
+    {# X / Telegram cards don't render SVG: an SVG banner ships with a PNG twin of the same name #}
+    {% if post.image_en.name|slice:"-4:" == ".svg" %}
+    <meta property="og:image" content="{{ post.image_en.url|slice:":-4" }}.png" />
+    {% else %}
+    <meta property="og:image" content="{{ post.image_en.url }}" />
+    {% endif %}
+{% else %}
+    {{ block.super }}
+{% endif %}
+{% endblock og_image %}
 
 {% block content %}
 
