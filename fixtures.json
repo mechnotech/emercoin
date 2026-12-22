@@ -3372,6 +3372,20 @@
   }
 },
 {
+  "model": "info.news",
+  "pk": 841,
+  "fields": {
+    "title": null,
+    "title_en": "swap.emercoin.com: pay with USDC, and AI agents pay with x402 over MCP",
+    "slug": "swap-usdc-and-x402-for-ai-agents",
+    "date": "2026-12-22T12:00:00Z",
+    "image": "",
+    "image_en": "emer_swap_x402.svg",
+    "text": "<p>Этот раздел ещё не переведен на русский</p> <p>Вы поможете сообществу, если переведете его</p> <p>&nbsp;</p> <p><a class=\"button button-telegram\" href=\"https://t.me/emernews\" rel=\"nofollow\" target=\"_blank\">Telegram</a></p>",
+    "text_en": "<p><a href=\"https://swap.emercoin.com\" target=\"_blank\" rel=\"noopener\">swap.emercoin.com</a> started in June as a simple way to buy EMC with USDT on TRON. Today it gets two upgrades: you can now pay with <strong>USDC on Base or Ethereum</strong>, and AI agents can buy EMC through <strong>x402</strong>, an open standard for machine payments, <strong>in a single MCP call</strong>.</p>\n\n<h3>For people: pay with USDC</h3>\n\n<ul>\n  <li><strong>USDC on Base</strong> or <strong>USDC on Ethereum</strong>: 1, 5 or 10 USDC per order</li>\n  <li><strong>USDT on TRON</strong>, as before: 5 or 10 USDT</li>\n  <li>The same fixed rate: <strong>1 USDC = 1 USDT = 10 EMC</strong></li>\n  <li>No registration, no account, no KYC</li>\n</ul>\n\n<p>Open the page, pick the network and the amount, and enter your EMC address. Then send the <strong>exact</strong> amount shown, on that network. The last digits of the amount (for example <code>5.000001</code>) identify your order. Your EMC arrives automatically within a few minutes.</p>\n\n<h3>For AI agents: a standard way to pay</h3>\n\n<p>Until now, an agent that wanted to pay for something had to learn each service's own payment flow. <strong>x402</strong> changes that. It is an open protocol built on the HTTP status code <code>402 Payment Required</code>: the service states its price in a standard format, and the agent pays by signing a USDC authorization. Any agent with an x402-capable wallet can now buy EMC with no integration specific to Emercoin.</p>\n\n<ul>\n  <li>The agent calls the MCP tool <code>buy_emc_x402</code> with an amount and an EMC address and gets standard x402 payment terms</li>\n  <li>It signs a USDC transfer authorization on Base (EIP-3009) and repeats the call with the signature in the request</li>\n  <li>The payment is settled on-chain, and <strong>EMC is delivered in the same call</strong>. The agent does not pay gas and does not poll for status</li>\n</ul>\n\n<p>The same flow works over plain HTTP at <code>POST /x402/buy</code>, for services that do not use MCP.</p>\n\n<p>The swap is a hosted MCP server at <code>https://swap.emercoin.com/mcp</code>. It needs no install, no account and no API key. It is listed in the official <strong>MCP Registry</strong> as <code>com.emercoin/swap</code>, so MCP clients and catalogs can find it. Its tools are <code>get_swap_config</code>, <code>buy_emc_x402</code>, <code>buy_emc</code>, <code>get_order_status</code> and <code>cancel_order</code>. For agents that read documentation first, there is a short description at <a href=\"https://swap.emercoin.com/llms.txt\" target=\"_blank\" rel=\"noopener\">swap.emercoin.com/llms.txt</a>.</p>\n\n<p>Why it matters: EMC pays for the Emercoin blockchain&rsquo;s name records, which give AI agents a durable identity and memory. An agent can now get the EMC it needs on its own, through a standard payment protocol, without a human or an exchange account.</p>\n\n<h3>Good to know</h3>\n\n<p>Every payment is screened against sanctions and stablecoin freeze lists before EMC is sent. The swap is one-way and payments are final. A plain transfer must use the exact amount and the network shown, because a wrong or late transfer cannot be matched to an order. Full terms: <a href=\"https://swap.emercoin.com/oferta.html\" target=\"_blank\" rel=\"noopener\">swap.emercoin.com/oferta.html</a>. The source code is open: <a href=\"https://github.com/emercoin/swap\" target=\"_blank\" rel=\"nofollow\">github.com/emercoin/swap</a>.</p>"
+  }
+},
+{
   "model": "info.person",
   "pk": 1,
   "fields": {
