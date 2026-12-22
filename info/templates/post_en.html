@@ -27,7 +27,7 @@
       <div class="article__content">
          <div class="article__body">
             <div class="article__meta">
-               <time class="article__date" datetime="{{ post.date }}"></time>
+               <time class="article__date" datetime="{{ post.date|date:"Y-m-d" }}"></time>
             </div>
             <div class="article__text">
                {{ post.text_en|safe }}
